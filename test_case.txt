@@ -1,0 +1,37 @@
+Q1: Detecting Negative Weight Cycle
+Input:
+5 6
+1 2 4
+2 3 -10
+3 4 3
+4 2 2
+1 5 5
+5 4 2
+1
+Expected Output:
+Negative cycle found: 2 3 4 2
+
+Q2: Currency Arbitrage Detection
+Currencies: USD, EUR, GBP
+Exchange rates:
+USD → EUR = 0.9
+EUR → GBP = 0.8
+GBP → USD = 1.4
+Expected Output:
+Arbitrage found: USD -> EUR -> GBP -> USD
+
+Q3: Optimizing Data Packet Routing
+Routers: A, B, C, D
+Delays:
+A → B = 4
+A → C = 5
+B → C = -2
+C → D = 3
+D → B = 1
+Expected Output:
+Shortest delay from A:
+B = 4
+C = 2
+D = 5
+Note: Adjacency List -> better for sparse networks
+      Adjacency Matrix -> better for dense networks
