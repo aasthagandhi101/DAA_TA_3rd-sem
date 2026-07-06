@@ -1,3 +1,4 @@
+----------------------------------
 Q1: Detecting Negative Weight Cycle
 Input:
 5 6
