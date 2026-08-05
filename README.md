@@ -25,7 +25,7 @@ Using the parent array to reconstruct and print the cycle.
 If no cycle exists, it prints "No negative cycle".
 
 
-Why this is important
+Q)Why this is important
  Detecting negative cycles is crucial in routing algorithms, financial arbitrage
 detection, and simulation models.
  Bellman-Ford is one of the few algorithms that can handle graphs with negative
