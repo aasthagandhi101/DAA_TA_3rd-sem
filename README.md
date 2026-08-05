@@ -1,6 +1,7 @@
 ------------------
 ===========================
 Q1. Detecting Negative Weight Cycle
+============================
 
 Problem Statement
 The Bellman-Ford algorithm is used to find the shortest paths from a single source to all other
